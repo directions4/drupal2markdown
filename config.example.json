@@ -1,0 +1,17 @@
+{
+  "database": {
+    "host": "localhost",
+    "user": "root",
+    "password": "",
+    "database": "your_drupal_database"
+  },
+  "output": {
+    "directory": "./output",
+    "imageBasePath": "/images"
+  },
+  "migration": {
+    "contentType": "story",
+    "categoryVocabulary": "vocabulary_1",
+    "tagVocabulary": "vocabulary_2"
+  }
+}
